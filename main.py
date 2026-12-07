@@ -7,7 +7,7 @@ load_dotenv()
 
 
 def main():
-
+    print("Hello form langchain-course")
     information = """
     Muhammad[a] (c. 570 CE – 8 June 632 CE)[b] was an Arab religious, military, and political leader, and the founder of Islam.[c] According to Islam, he was the final prophet of God who was divinely inspired to preach and confirm the monotheistic teachings of Adam, Noah, Abraham, Moses, Jesus, and other prophets in Islam. He is believed by Muslims to be the Seal of the Prophets, and along with the Quran, his teachings and normative examples form the basis for Islamic religious belief.
 
@@ -30,7 +30,7 @@ According to the traditional account,[1][2][3] Muhammad was born in Mecca to the
     )
 
     # llm = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
-    llm = ChatOllama(model="gemma3:270m")
+    llm = ChatOllama(temperature=0,model="qwen2.5:1.5b")
 
     chain = summary_prompt_template | llm
 
