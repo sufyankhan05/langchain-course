@@ -437,6 +437,39 @@ wheels = [
 ]
 
 [[package]]
+name = "first-langchain-app"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "black" },
+    { name = "isort" },
+    { name = "langchain" },
+    { name = "langchain-google-genai" },
+    { name = "langchain-groq" },
+    { name = "langchain-ollama" },
+    { name = "langchain-openai" },
+    { name = "langchain-tavily" },
+    { name = "langchain-xai" },
+    { name = "python-dotenv" },
+    { name = "tavily-python" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "isort", specifier = ">=9.0.2" },
+    { name = "langchain", specifier = ">=1.5.2" },
+    { name = "langchain-google-genai", specifier = ">=4.5.4" },
+    { name = "langchain-groq", specifier = ">=1.2.1" },
+    { name = "langchain-ollama", specifier = ">=1.2.0" },
+    { name = "langchain-openai", specifier = ">=1.8.7" },
+    { name = "langchain-tavily", specifier = ">=0.2.18" },
+    { name = "langchain-xai", specifier = ">=1.4.1" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "tavily-python", specifier = ">=0.8.5" },
+]
+
+[[package]]
 name = "frozenlist"
 version = "1.8.0"
 source = { registry = "https://pypi.org/simple" }
@@ -766,39 +799,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a7/3b/bcc53ad5e7856c81f91c3ade8ec096141a1d48c14020ce222f5ce9aa074d/langchain_core-1.9.1.tar.gz", hash = "sha256:7b830cf7df69d154789e3b478d1218499fe13d330962121bbe8401551ddebc77", size = 1034139, upload-time = "2026-12-04T21:00:03.85Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/1c/4f/19105ec2f6afac175bec529503dd190f0d4c7fe1bf9204a07d503e792721/langchain_core-1.9.1-py3-none-any.whl", hash = "sha256:e23990cb49cc5c0a608e635b69c9580f6a8f99dfe3d27e2722fac3e1afe65ff5", size = 595159, upload-time = "2026-12-04T21:00:01.991Z" },
-]
-
-[[package]]
-name = "langchain-course"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "black" },
-    { name = "isort" },
-    { name = "langchain" },
-    { name = "langchain-google-genai" },
-    { name = "langchain-groq" },
-    { name = "langchain-ollama" },
-    { name = "langchain-openai" },
-    { name = "langchain-tavily" },
-    { name = "langchain-xai" },
-    { name = "python-dotenv" },
-    { name = "tavily-python" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "black", specifier = ">=26.10.1" },
-    { name = "isort", specifier = ">=9.0.2" },
-    { name = "langchain", specifier = ">=1.5.2" },
-    { name = "langchain-google-genai", specifier = ">=4.5.4" },
-    { name = "langchain-groq", specifier = ">=1.2.1" },
-    { name = "langchain-ollama", specifier = ">=1.2.0" },
-    { name = "langchain-openai", specifier = ">=1.8.7" },
-    { name = "langchain-tavily", specifier = ">=0.2.18" },
-    { name = "langchain-xai", specifier = ">=1.4.1" },
-    { name = "python-dotenv", specifier = ">=1.2.4" },
-    { name = "tavily-python", specifier = ">=0.8.5" },
 ]
 
 [[package]]
