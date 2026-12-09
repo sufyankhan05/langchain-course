@@ -46,6 +46,8 @@
 
 
 
+#project/search-agent
+
 from typing import List
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
@@ -70,7 +72,8 @@ class AgentResponse(BaseModel):
     sources: List[Source] = Field(default_factory=list, description="List of sources used to generate the answer")
 
 #instance of an llm
-llm = ChatOllama(model="qwen2.5:3b")
+llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash")
+# llm = ChatOllama(model="qwen2.5:3b")
 tools = [TavilySearch()]
 agent = create_agent(model=llm,tools=tools,response_format=AgentResponse)
 
