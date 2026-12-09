@@ -1,3 +1,5 @@
+#First langchain-App
+
 # from langchain_ollama import ChatOllama
 # from langchain_google_genai import ChatGoogleGenerativeAI
 # from langchain_core.prompts import PromptTemplate
@@ -71,7 +73,7 @@ class AgentResponse(BaseModel):
     answer:str = Field(description="The agent's answer to the query")
     sources: List[Source] = Field(default_factory=list, description="List of sources used to generate the answer")
 
-#instance of an llm
+#Instance of an llm
 llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash")
 # llm = ChatOllama(model="qwen2.5:3b")
 tools = [TavilySearch()]
